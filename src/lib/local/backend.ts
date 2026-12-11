@@ -232,8 +232,11 @@ function readable(table: string, rows: Row[], me: Caller): Row[] {
   }
 }
 
-/** RLS の insert/update。はじかれたら「0行更新」で返す（本家のRLSと同じで、エラーにはならない）。 */
-function writable(table: string, row: Row, me: Caller): boolean {
+/**
+ * RLS の insert。はじかれたら黙って落とす（本家のRLSと同じで、エラーにはならない）。
+ * orders の insert だけは「自分名義なら可」。
+ */
+function insertable(table: string, row: Row, me: Caller): boolean {
   switch (table) {
     case "products":
       return me.isAdmin;
@@ -246,9 +249,32 @@ function writable(table: string, row: Row, me: Caller): boolean {
   }
 }
 
+/**
+ * RLS の update/delete。はじかれたら「0行更新」で返す。
+ *
+ * **orders の update を管理者だけにしているのは意図的。**
+ * 一般ユーザーは自分の注文であってもステータスを書き換えられない。
+ * ここを `row.user_id === me.id` でも通すようにすると、/admin/orders を直打ちした
+ * 一般ユーザーが自分の注文を操作できてしまい、バグ13の「閲覧はできるが操作はできない」が崩れる。
+ */
+function updatable(table: string, row: Row, me: Caller): boolean {
+  switch (table) {
+    case "products":
+    case "orders":
+      return me.isAdmin;
+    case "profiles":
+      return me.isAdmin || row.id === me.id;
+    default:
+      return false;
+  }
+}
+
+/** PostgREST の timestamptz 出力に合わせる（UTC・末尾は `+00:00`、`Z` ではない）。 */
+const stamp = () => new Date().toISOString().replace("Z", "+00:00");
+
 function touch(table: string, row: Row): void {
   // set_updated_at() トリガ相当。管理画面の商品一覧が updated_at の降順なので外せない
-  if (table === "products" || table === "profiles") row.updated_at = new Date().toISOString();
+  if (table === "products" || table === "profiles") row.updated_at = stamp();
 }
 
 async function rest(path: string, url: URL, init: RequestInit | undefined): Promise<Response> {
@@ -299,8 +325,8 @@ async function rest(path: string, url: URL, init: RequestInit | undefined): Prom
     const incoming = Array.isArray(payload) ? payload : [payload];
     const inserted: Row[] = [];
     for (const r of incoming) {
-      if (!writable(table, r, me)) continue; // RLS違反。本家も静かに落とす
-      const row: Row = { id: crypto.randomUUID(), created_at: new Date().toISOString(), ...r };
+      if (!insertable(table, r, me)) continue; // RLS違反。本家も静かに落とす
+      const row: Row = { id: crypto.randomUUID(), created_at: stamp(), ...r };
       touch(table, row);
       store.push(row);
       inserted.push(row);
@@ -319,7 +345,7 @@ async function rest(path: string, url: URL, init: RequestInit | undefined): Prom
     const updated: Row[] = [];
     for (const row of store) {
       if (!matches(row, fs)) continue;
-      if (!writable(table, row, me)) continue; // 権限が無ければ0行更新。画面にエラーは出ない
+      if (!updatable(table, row, me)) continue; // 権限が無ければ0行更新。画面にエラーは出ない
       Object.assign(row, patch);
       touch(table, row);
       updated.push(row);
@@ -334,7 +360,7 @@ async function rest(path: string, url: URL, init: RequestInit | undefined): Prom
 
   /* ---- DELETE ---- */
   if (method === "DELETE") {
-    const kept = store.filter((row) => !(matches(row, fs) && writable(table, row, me)));
+    const kept = store.filter((row) => !(matches(row, fs) && updatable(table, row, me)));
     (db as unknown as Record<string, Row[]>)[table] = kept;
     saveDb(db);
     return new Response(null, { status: 204 });

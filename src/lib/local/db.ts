@@ -62,29 +62,31 @@ async function freshDb(): Promise<Db> {
   };
 }
 
-let cache: Db | null = null;
+/**
+ * localStorage が読めない環境（プライベートウィンドウ等）でだけ使う保険。
+ * 通常は毎回 localStorage を読む。**メモリにキャッシュしない。**
+ * タブを2枚開いて別々に操作されたとき、古い内容で上書きして
+ * もう一方の注文を消してしまうため（受講者が普通にやる操作）。
+ */
+let fallback: Db | null = null;
 
 export async function getDb(): Promise<Db> {
-  if (cache) return cache;
   try {
     const raw = localStorage.getItem(KEY);
     if (raw) {
       const parsed = JSON.parse(raw) as Db;
-      if (parsed && parsed.v === VERSION) {
-        cache = parsed;
-        return cache;
-      }
+      if (parsed && parsed.v === VERSION) return parsed;
     }
   } catch {
-    // localStorage が使えない／壊れている場合は初期データで動かす
+    if (fallback) return fallback;
   }
-  cache = await freshDb();
-  saveDb(cache);
-  return cache;
+  const db = await freshDb();
+  saveDb(db);
+  return db;
 }
 
 export function saveDb(db: Db): void {
-  cache = db;
+  fallback = db;
   try {
     localStorage.setItem(KEY, JSON.stringify(db));
   } catch {
@@ -94,7 +96,7 @@ export function saveDb(db: Db): void {
 
 /** 初期状態に戻す。旧 `npm run reset` の置き換え。 */
 export async function resetDb(): Promise<void> {
-  cache = null;
+  fallback = null;
   try {
     localStorage.removeItem(KEY);
   } catch {

@@ -734,7 +734,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-09-12T10:23:00.000000+09:00",
+      "created_at": "2025-09-12T01:23:00+00:00",
       "id": "3d7433b4-d028-58a8-87aa-387b5273eb40"
     },
     {
@@ -756,7 +756,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-09-18T14:05:00.000000+09:00",
+      "created_at": "2025-09-18T05:05:00+00:00",
       "id": "eea14963-7e82-5bfa-8259-8d3ee4e3f7b6"
     },
     {
@@ -778,7 +778,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒100-0001 東京都千代田区千代田1-1",
       "payment_method": "代金引換",
-      "created_at": "2025-09-25T09:45:00.000000+09:00",
+      "created_at": "2025-09-25T00:45:00+00:00",
       "id": "380a0e8a-a808-5582-a8a3-40909761c4cf"
     },
     {
@@ -800,7 +800,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-10-03T11:30:00.000000+09:00",
+      "created_at": "2025-10-03T02:30:00+00:00",
       "id": "981b9416-0ef3-5c11-8c31-351d72bba0f3"
     },
     {
@@ -828,7 +828,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "コンビニ決済",
-      "created_at": "2025-10-10T16:12:00.000000+09:00",
+      "created_at": "2025-10-10T07:12:00+00:00",
       "id": "5ff1af70-62ce-5b03-ac03-be45fa31ee07"
     },
     {
@@ -850,7 +850,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒100-0001 東京都千代田区千代田1-1",
       "payment_method": "クレジットカード",
-      "created_at": "2025-10-15T13:40:00.000000+09:00",
+      "created_at": "2025-10-15T04:40:00+00:00",
       "id": "1281cf4f-6a05-5f85-a12d-a79252ea3d0b"
     },
     {
@@ -872,7 +872,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-10-22T08:55:00.000000+09:00",
+      "created_at": "2025-10-21T23:55:00+00:00",
       "id": "152cf5a8-d41b-5010-8c81-e7a5f5f847d2"
     },
     {
@@ -900,7 +900,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "コンビニ決済",
-      "created_at": "2025-10-28T17:20:00.000000+09:00",
+      "created_at": "2025-10-28T08:20:00+00:00",
       "id": "aa32a304-d88f-5084-ad12-eb088d13f33e"
     },
     {
@@ -922,7 +922,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-11-05T12:10:00.000000+09:00",
+      "created_at": "2025-11-05T03:10:00+00:00",
       "id": "65b6d8f3-4c85-570b-9d80-5f4eaa1f99e2"
     },
     {
@@ -944,7 +944,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-11-12T15:33:00.000000+09:00",
+      "created_at": "2025-11-12T06:33:00+00:00",
       "id": "0965a513-1d31-58ef-bec0-44804bb66e22"
     },
     {
@@ -972,7 +972,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒100-0001 東京都千代田区千代田1-1",
       "payment_method": "クレジットカード",
-      "created_at": "2025-11-18T10:05:00.000000+09:00",
+      "created_at": "2025-11-18T01:05:00+00:00",
       "id": "e8edb449-6476-5c03-90e4-60896060f2c2"
     },
     {
@@ -994,7 +994,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "コンビニ決済",
-      "created_at": "2025-11-25T14:48:00.000000+09:00",
+      "created_at": "2025-11-25T05:48:00+00:00",
       "id": "8940064c-60df-5e33-aa89-8b5f5127c136"
     },
     {
@@ -1022,7 +1022,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-12-01T09:15:00.000000+09:00",
+      "created_at": "2025-12-01T00:15:00+00:00",
       "id": "f9f8242f-3ab2-5de9-bd99-1817b2f4e65a"
     },
     {
@@ -1044,7 +1044,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-12-08T11:22:00.000000+09:00",
+      "created_at": "2025-12-08T02:22:00+00:00",
       "id": "1915e1c7-1c5b-513f-b8cb-72000f6c2b55"
     },
     {
@@ -1066,7 +1066,7 @@ export const SEED = {
       "status": "キャンセル",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-12-15T16:50:00.000000+09:00",
+      "created_at": "2025-12-15T07:50:00+00:00",
       "id": "ca91bc9c-c1d5-5f1a-a178-b9cabd5ceb9a"
     },
     {
@@ -1094,7 +1094,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "代金引換",
-      "created_at": "2025-12-20T13:40:00.000000+09:00",
+      "created_at": "2025-12-20T04:40:00+00:00",
       "id": "9b11d076-3763-53e4-8303-b4a5fb695ac0"
     },
     {
@@ -1116,7 +1116,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒100-0001 東京都千代田区千代田1-1",
       "payment_method": "クレジットカード",
-      "created_at": "2025-12-25T10:00:00.000000+09:00",
+      "created_at": "2025-12-25T01:00:00+00:00",
       "id": "e7072b06-22fb-528d-925e-33429cb10a4e"
     },
     {
@@ -1138,7 +1138,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2025-12-28T15:10:00.000000+09:00",
+      "created_at": "2025-12-28T06:10:00+00:00",
       "id": "9f245c1e-dacc-5650-95e0-b2e45ab44bd3"
     },
     {
@@ -1166,7 +1166,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-01-05T10:30:00.000000+09:00",
+      "created_at": "2026-01-05T01:30:00+00:00",
       "id": "89dea793-a52d-5dfb-8006-ed3705b3d011"
     },
     {
@@ -1188,7 +1188,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "コンビニ決済",
-      "created_at": "2026-01-12T14:20:00.000000+09:00",
+      "created_at": "2026-01-12T05:20:00+00:00",
       "id": "f830d965-d3df-5d6a-864e-fc7a6683c0b5"
     },
     {
@@ -1210,7 +1210,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-01-20T09:45:00.000000+09:00",
+      "created_at": "2026-01-20T00:45:00+00:00",
       "id": "2784cf3a-3a84-53f9-8a55-923f5c68d2cf"
     },
     {
@@ -1232,7 +1232,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒100-0001 東京都千代田区千代田1-1",
       "payment_method": "クレジットカード",
-      "created_at": "2026-01-28T11:55:00.000000+09:00",
+      "created_at": "2026-01-28T02:55:00+00:00",
       "id": "a574b1ef-bbf6-5549-ae10-97f50e65e38b"
     },
     {
@@ -1260,7 +1260,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-02-03T13:15:00.000000+09:00",
+      "created_at": "2026-02-03T04:15:00+00:00",
       "id": "ff5e10e2-16f8-5a1d-a3d1-ebe3c0adbeac"
     },
     {
@@ -1282,7 +1282,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "コンビニ決済",
-      "created_at": "2026-02-10T16:30:00.000000+09:00",
+      "created_at": "2026-02-10T07:30:00+00:00",
       "id": "bc1a45e7-ef08-5554-ae28-2fa30355bf2a"
     },
     {
@@ -1304,7 +1304,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-02-18T10:00:00.000000+09:00",
+      "created_at": "2026-02-18T01:00:00+00:00",
       "id": "cf751730-f69e-5551-84bd-ef29208c376b"
     },
     {
@@ -1326,7 +1326,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-02-25T14:45:00.000000+09:00",
+      "created_at": "2026-02-25T05:45:00+00:00",
       "id": "8d86edd3-a3e4-53c7-9725-25ae8fdd5769"
     },
     {
@@ -1354,7 +1354,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-03-03T11:20:00.000000+09:00",
+      "created_at": "2026-03-03T02:20:00+00:00",
       "id": "7580e335-1141-5205-85b4-844547cfa537"
     },
     {
@@ -1376,7 +1376,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "代金引換",
-      "created_at": "2026-03-10T09:10:00.000000+09:00",
+      "created_at": "2026-03-10T00:10:00+00:00",
       "id": "3bbcdc4f-389b-5e3b-b531-101faf2981eb"
     },
     {
@@ -1398,7 +1398,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒100-0001 東京都千代田区千代田1-1",
       "payment_method": "クレジットカード",
-      "created_at": "2026-03-15T15:30:00.000000+09:00",
+      "created_at": "2026-03-15T06:30:00+00:00",
       "id": "d7a2dff9-4436-5196-bc28-494f47d120d0"
     },
     {
@@ -1420,7 +1420,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-03-18T12:40:00.000000+09:00",
+      "created_at": "2026-03-18T03:40:00+00:00",
       "id": "b2eaaaac-0fc3-508e-8175-b1923e293c0f"
     },
     {
@@ -1442,7 +1442,7 @@ export const SEED = {
       "status": "お届け済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-03-22T17:00:00.000000+09:00",
+      "created_at": "2026-03-22T08:00:00+00:00",
       "id": "0b6f6b13-016a-5f2d-938f-9b3879ae959a"
     },
     {
@@ -1464,7 +1464,7 @@ export const SEED = {
       "status": "発送済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "コンビニ決済",
-      "created_at": "2026-03-25T10:50:00.000000+09:00",
+      "created_at": "2026-03-25T01:50:00+00:00",
       "id": "72153aee-d9e6-56aa-9b0f-270ea381d195"
     },
     {
@@ -1492,7 +1492,7 @@ export const SEED = {
       "status": "発送済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-03-28T14:15:00.000000+09:00",
+      "created_at": "2026-03-28T05:15:00+00:00",
       "id": "ae2b98ce-7e38-55b5-9397-f1ddc9e4dcfc"
     },
     {
@@ -1520,7 +1520,7 @@ export const SEED = {
       "status": "配送中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-01T09:30:00.000000+09:00",
+      "created_at": "2026-04-01T00:30:00+00:00",
       "id": "312fc81c-310c-514b-9c5d-c171b9db6735"
     },
     {
@@ -1542,7 +1542,7 @@ export const SEED = {
       "status": "配送中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-03T11:45:00.000000+09:00",
+      "created_at": "2026-04-03T02:45:00+00:00",
       "id": "9afc6c42-515f-50b1-baa7-509cec2bb546"
     },
     {
@@ -1564,7 +1564,7 @@ export const SEED = {
       "status": "配送中",
       "shipping_address": "〒100-0001 東京都千代田区千代田1-1",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-05T13:20:00.000000+09:00",
+      "created_at": "2026-04-05T04:20:00+00:00",
       "id": "8409aee6-7fe7-5932-ae70-8d888191cab1"
     },
     {
@@ -1586,7 +1586,7 @@ export const SEED = {
       "status": "発送済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "代金引換",
-      "created_at": "2026-04-08T10:10:00.000000+09:00",
+      "created_at": "2026-04-08T01:10:00+00:00",
       "id": "97c825cf-0b77-54b8-878c-1ccc874b621f"
     },
     {
@@ -1608,7 +1608,7 @@ export const SEED = {
       "status": "発送済",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-10T15:55:00.000000+09:00",
+      "created_at": "2026-04-10T06:55:00+00:00",
       "id": "faa0ebaf-d3f3-53df-9738-675d0dd0dba2"
     },
     {
@@ -1630,7 +1630,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "コンビニ決済",
-      "created_at": "2026-04-12T08:40:00.000000+09:00",
+      "created_at": "2026-04-11T23:40:00+00:00",
       "id": "befe4026-33d8-5c56-b91a-134899629717"
     },
     {
@@ -1658,7 +1658,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-14T12:30:00.000000+09:00",
+      "created_at": "2026-04-14T03:30:00+00:00",
       "id": "af8c1bb4-4d59-590e-8580-fd348b06bbca"
     },
     {
@@ -1680,7 +1680,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-15T14:10:00.000000+09:00",
+      "created_at": "2026-04-15T05:10:00+00:00",
       "id": "fced5402-9112-5052-841a-969450ba8196"
     },
     {
@@ -1702,7 +1702,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒100-0001 東京都千代田区千代田1-1",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-16T10:00:00.000000+09:00",
+      "created_at": "2026-04-16T01:00:00+00:00",
       "id": "3271f634-8fa3-5274-8c30-c92c79991bf6"
     },
     {
@@ -1730,7 +1730,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "代金引換",
-      "created_at": "2026-04-17T16:20:00.000000+09:00",
+      "created_at": "2026-04-17T07:20:00+00:00",
       "id": "e5c9262b-055c-50fc-abba-77f4a706f534"
     },
     {
@@ -1752,7 +1752,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-18T09:00:00.000000+09:00",
+      "created_at": "2026-04-18T00:00:00+00:00",
       "id": "de650eef-75bb-5496-b2fe-154b971a2911"
     },
     {
@@ -1774,7 +1774,7 @@ export const SEED = {
       "status": "キャンセル",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "コンビニ決済",
-      "created_at": "2026-04-19T11:30:00.000000+09:00",
+      "created_at": "2026-04-19T02:30:00+00:00",
       "id": "3cd66624-fb2b-5c44-80a3-4aec8e2fa639"
     },
     {
@@ -1796,7 +1796,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-20T13:50:00.000000+09:00",
+      "created_at": "2026-04-20T04:50:00+00:00",
       "id": "beff917c-73f5-5114-9b45-0900d5adbbf5"
     },
     {
@@ -1824,7 +1824,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-21T10:15:00.000000+09:00",
+      "created_at": "2026-04-21T01:15:00+00:00",
       "id": "94385114-1abf-5e92-8165-692a53b6fc76"
     },
     {
@@ -1846,7 +1846,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "代金引換",
-      "created_at": "2026-04-22T15:30:00.000000+09:00",
+      "created_at": "2026-04-22T06:30:00+00:00",
       "id": "e315906f-6e9a-56b2-9670-7d691eacf7d4"
     },
     {
@@ -1874,7 +1874,7 @@ export const SEED = {
       "status": "処理中",
       "shipping_address": "〒321-4217 栃木県芳賀郡益子町益子4852",
       "payment_method": "クレジットカード",
-      "created_at": "2026-04-23T08:00:00.000000+09:00",
+      "created_at": "2026-04-22T23:00:00+00:00",
       "id": "b1f68f52-ed63-543a-a778-198dae0897a1"
     }
   ],
