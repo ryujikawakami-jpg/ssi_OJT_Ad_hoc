@@ -401,7 +401,13 @@ export function installLocalBackend(): void {
     }
 
     const url = new URL(raw, window.location.origin);
-    const path = url.pathname;
+    // NEXT_PUBLIC_SUPABASE_URL が未設定のままビルドされると、REST直叩きの2箇所
+    // （products/page.tsx・login/page.tsx）が `undefined/rest/v1/...` を投げる。
+    // 先頭に何が付いていても `/rest/v1/` `/auth/v1/` から先だけを見る。
+    // こうしておくと、環境変数がどうなっていても外へ出ないし、404にもならない。
+    const marker = url.pathname.includes("/auth/v1/") ? "/auth/v1/" : "/rest/v1/";
+    const cut = url.pathname.indexOf(marker);
+    const path = cut === -1 ? url.pathname : url.pathname.slice(cut);
 
     await sleep(LATENCY_MS);
     try {
