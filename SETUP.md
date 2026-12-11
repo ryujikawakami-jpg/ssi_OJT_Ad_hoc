@@ -1,63 +1,46 @@
 # ShopDemo セットアップ手順
 
-## 1. Supabase プロジェクト作成
+**このアプリは外部のデータベースを使いません。** データは受講者のブラウザの中
+（localStorage）に持ち、Supabase宛てのHTTP通信は `src/lib/local/backend.ts` が
+ブラウザ内で受け止めて同じ形の応答を返します。詳しくは `src/lib/local/README.md`。
 
-1. [Supabase](https://supabase.com) にログインし、新規プロジェクトを作成
-2. **Project Settings > API** から以下を取得:
-   - `Project URL` → `NEXT_PUBLIC_SUPABASE_URL`
-   - `anon public` key → `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-   - `service_role` key → `SUPABASE_SERVICE_KEY`=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Indib3N6dWl5dHBjcXFpdXZyY3h0Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NjkyNTQ5MywiZXhwIjoyMDkyNTAxNDkzfQ.3fcs_pVqM96sB632NH0jK-GPY5WLaKj_a5Cyr89wYdo（リセットスクリプト用）
+そのため Supabase のプロジェクト作成・スキーマ投入・ユーザー作成・環境変数の設定は
+**いずれも不要**です。`src/lib/supabase.ts` のプレースホルダ
+（`https://placeholder.supabase.co`）がそのまま使われます。
 
-## 2. データベース初期化
-
-Supabase Dashboard の **SQL Editor** で以下を順番に実行:
-
-```
-1. supabase/schema.sql  — テーブル・RLS・トリガー作成
-2. supabase/seed.sql    — 商品・注文・クーポンのシードデータ
-```
-
-## 3. ユーザー作成
-
-Supabase Dashboard の **Authentication > Users** から2名作成:
-
-| メール | パスワード | メタデータ |
-|--------|-----------|-----------|
-| admin@shopdemo.com | shopdemo2026 | `{"role": "admin"}` |
-| user@shopdemo.com | shopdemo2026 | `{"role": "user"}` |
-
-作成後、`profiles` テーブルのUUIDを確認し、`seed.sql` のプレースホルダUUIDを置換して再実行:
-- `11111111-1111-1111-1111-111111111111` → admin の UUID
-- `22222222-2222-2222-2222-222222222222` → user の UUID
-
-## 4. 環境変数設定
-
-```bash
-cp .env.local.example .env.local
-# 取得した値を設定
-```
-
-## 5. ローカル開発
+## 1. ローカル開発
 
 ```bash
 npm install
 npm run dev
 ```
 
-## 6. Vercel デプロイ
-
-1. GitHub にリポジトリをpush
-2. [Vercel](https://vercel.com) でインポート
-3. Environment Variables に以下を設定:
-   - `NEXT_PUBLIC_SUPABASE_URL`
-   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-4. Deploy
-
-## 7. 研修リセット
+## 2. デプロイ（Cloud Run）
 
 ```bash
-SUPABASE_URL=https://xxx.supabase.co SUPABASE_SERVICE_KEY=xxx npm run reset
+gcloud run deploy shopdemo \
+  --source . \
+  --project widsley-skillcheck \
+  --region asia-northeast1 \
+  --allow-unauthenticated \
+  --port 8080 --memory 512Mi --min-instances 0 --max-instances 4
 ```
+
+`Dockerfile` が standalone 出力を使って `server.js` を動かします。
+**環境変数は渡しません**（渡しても意味がありません。通信はブラウザ内で止まります）。
+
+Cloud Build の自動トリガは**あえて作っていません**。ShopDemoの更新は研修サイクルごとに
+数えるほどしかなく、個人アカウントのGitHubリポジトリにCloud Buildの接続を足すより、
+上のコマンドを1回叩くほうが単純だからです。
+
+## 3. 研修リセット
+
+受講者のブラウザで、DevToolsのコンソールに `shopdemoReset()` と打つと初期状態に戻ります
+（画面にボタンは出していません）。ブラウザ・プロファイルごとに別々のデータなので、
+ある受講者のリセットが他の受講者に影響することはありません。
+
+`npm run reset` と `scripts/reset.ts` は、**Supabaseを使っていた頃の名残**です。
+いまのアプリからは使いません。
 
 ## 研修用アカウント
 
@@ -65,3 +48,9 @@ SUPABASE_URL=https://xxx.supabase.co SUPABASE_SERVICE_KEY=xxx npm run reset
 |--------|--------|-----------|
 | 管理者 | admin@shopdemo.com | shopdemo2026 |
 | 一般 | user@shopdemo.com | shopdemo2026 |
+
+## 旧構成（Supabase）について
+
+2026-12 まではSupabaseをバックエンドに使っていました。移行の経緯と、
+移行後も19件のバグがそのまま再現することの検証結果は、ai-team 側の
+`teams/education/specs/shopdemo_migration_inventory.md` にあります。
